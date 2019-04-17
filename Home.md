@@ -1,6 +1,4 @@
-Welcome to the Calendario-JS wiki!
-
-
+`
 
 let calend = document.querySelectorAll('#tabela-calendario [name]');
 
@@ -95,3 +93,4 @@ document.getElementById('mesAnterior').addEventListener("click", function(){
    console.log(getMeses)
 });
 /**************** Fim do Comando para retroceder os meses ******************/
+`
